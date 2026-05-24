@@ -1,7 +1,6 @@
-import 'dart:developer';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
+import 'package:go_router/go_router.dart';
 import 'package:pauseguitare/theme/app_colors.dart';
 
 class Navbar extends StatelessWidget implements PreferredSizeWidget {
@@ -30,7 +29,7 @@ class Navbar extends StatelessWidget implements PreferredSizeWidget {
           ),
           child: IconButton(
             onPressed: () {
-              inspect('clic');
+              context.goNamed('user');
             },
             icon: Icon(Icons.person, color: Colors.white),
           ),

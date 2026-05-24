@@ -1,5 +1,3 @@
-import 'dart:developer';
-
 import 'package:flutter/material.dart';
 import 'package:pauseguitare/services/programme_api.dart';
 import 'package:pauseguitare/widgets/programme/filter_form.dart';

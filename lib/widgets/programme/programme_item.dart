@@ -1,5 +1,3 @@
-import 'dart:developer';
-
 import 'package:flutter/material.dart';
 import 'package:pauseguitare/models/programme_artist.dart';
 import 'package:pauseguitare/theme/app_colors.dart';
@@ -62,7 +60,7 @@ class _ProgrammeItemState extends State<ProgrammeItem> {
           CircleAvatar(
             radius: 30,
             backgroundImage: NetworkImage(
-              'http://10.0.2.2:3000/images/artists/${widget.programmeArtist.artistPoster}',
+              'http://127.0.0.1:3000/images/artists/${widget.programmeArtist.artistPoster}',
             ),
           ),
           SizedBox(

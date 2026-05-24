@@ -10,7 +10,7 @@ class ArtistsApi {
     Future équivaut à une promesse JS
   */
   Future<List<Artist>> getAll() async {
-    Uri uri = Uri.parse('http://10.0.2.2:3000/artists');
+    Uri uri = Uri.parse('http://127.0.0.1:3000/artists');
 
     try {
       dynamic response = await http.get(uri);

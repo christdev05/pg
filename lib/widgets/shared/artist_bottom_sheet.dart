@@ -27,7 +27,7 @@ class ArtistBottomSheet extends StatelessWidget {
                       opacity: 0.8,
                       fit: BoxFit.cover,
                       image: NetworkImage(
-                        'http://10.0.2.2:3000/images/artists/${artist.poster}',
+                        'http://127.0.0.1:3000/images/artists/${artist.poster}',
                       ),
                     ),
                   ),

@@ -1,9 +1,6 @@
-import 'dart:developer';
-
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:pauseguitare/models/programme.dart';
-import 'package:pauseguitare/models/programme_artist.dart';
 import 'package:pauseguitare/widgets/programme/programme_item.dart';
 
 class FilterForm extends StatefulWidget {
